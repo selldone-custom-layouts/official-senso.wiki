@@ -1,0 +1,1 @@
+Senso wiki. The full pages are pushed from docs/wiki in the repository.
